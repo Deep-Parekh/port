@@ -1,4 +1,4 @@
-// Contract shared with the HealthVA Python API (mirrors api.py in the
+// Contract shared with the Health Agent Python API (mirrors api.py in the
 // health_agent repo). Keep in sync with docs/WEBAPP_PLAN.md.
 
 export type TraceEvent = {

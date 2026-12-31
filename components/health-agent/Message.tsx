@@ -15,7 +15,7 @@ export default function Message({ msg }: { msg: UiMessage }) {
 
   return (
     <div className={`${styles.msg} ${styles.assistant}`}>
-      <span className={styles.who}>HealthVA</span>
+      <span className={styles.who}>Health Agent</span>
       {msg.content && (
         <div className={`${styles.bubble} ${msg.error ? styles.errorBubble : ''}`}>
           <Markdown text={msg.content} />

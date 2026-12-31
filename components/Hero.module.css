@@ -107,6 +107,10 @@
     text-wrap: balance;
 }
 
+.nowrap {
+    white-space: nowrap;
+}
+
 /* Blinking terminal cursor after the headline (dark mode only) */
 .cursor {
     display: inline-block;

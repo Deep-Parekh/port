@@ -20,7 +20,7 @@ const skillCategories = [
     {
         title: 'Frameworks & Libraries',
         icon: <Layout size={20} />,
-        skills: ['React', 'Next.js', 'PyTorch', 'Langchain', 'BeautifulSoup']
+        skills: ['React', 'Next.js', 'Langchain', 'BeautifulSoup']
     },
     {
         title: 'Data & Tools',

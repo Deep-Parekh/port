@@ -21,7 +21,7 @@ export default function ProjectsSection() {
                     Featured <span className="gradient-text">Projects</span>
                 </motion.h2>
 
-                {/* Project 1: HealthVA */}
+                {/* Project 1: Health Agent */}
                 <motion.div
                     className={styles.projectCard}
                     initial={{ opacity: 0, y: 30 }}
@@ -29,7 +29,7 @@ export default function ProjectsSection() {
                     viewport={{ once: true }}
                 >
                     <div className={styles.projectContent}>
-                        <h3 className={styles.projectTitle}>HealthVA — Multi-Agent Health Assistant</h3>
+                        <h3 className={styles.projectTitle}>Health Agent — Multi-Agent Health Assistant</h3>
                         <div className={styles.projectTags}>
                             <span className={styles.tag}>Python</span>
                             <span className={styles.tag}>LangGraph</span>
@@ -46,10 +46,15 @@ export default function ProjectsSection() {
                             <br /><br />
                             User data stays protected — no personal identifiers are stored, and each session can only touch its own user&apos;s data,
                             enforced both in code and in the database. Runs on cloud models or fully local ones via Ollama.
+                            <br /><br />
+                            Grew out of an earlier, fully local diet-planning agent, whose nutrition tools it now includes.
                         </p>
                         <div className={styles.links}>
                             <a href="https://github.com/Deep-Parekh/health_agent" className={styles.linkBtn} target="_blank" rel="noopener noreferrer">
                                 <Github size={18} /> View Code
+                            </a>
+                            <a href="https://github.com/Deep-Parekh/diet_agent" className={styles.linkBtn} target="_blank" rel="noopener noreferrer">
+                                <Github size={18} /> Original Diet Agent
                             </a>
                         </div>
                     </div>
@@ -83,38 +88,7 @@ export default function ProjectsSection() {
                     </div>
                 </motion.div>
 
-                {/* Project 3: Diet Agent */}
-                <motion.div
-                    className={styles.projectCard}
-                    initial={{ opacity: 0, y: 30 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.2 }}
-                >
-                    <div className={styles.projectContent}>
-                        <h3 className={styles.projectTitle}>Diet Planning Agent</h3>
-                        <div className={styles.projectTags}>
-                            <span className={styles.tag}>Python</span>
-                            <span className={styles.tag}>LangGraph</span>
-                            <span className={styles.tag}>SQLite</span>
-                            <span className={styles.tag}>Local LLM</span>
-                        </div>
-                        <p className={styles.projectDesc}>
-                            A conversational diet-planning agent running completely locally using LangChain + LangGraph.
-                            Features include BMR/TDEE calculation, food lookup via local FoodData Central, and recipe search over a local SQLite database.
-                            <br /><br />
-                            Designed with safety guardrails and tool-calling capabilities to provide grounded nutritional advice without external dependencies.
-                            Its diet capabilities were later folded into HealthVA above.
-                        </p>
-                        <div className={styles.links}>
-                            <a href="https://github.com/Deep-Parekh/diet_agent" className={styles.linkBtn} target="_blank" rel="noopener noreferrer">
-                                <Github size={18} /> View Code
-                            </a>
-                        </div>
-                    </div>
-                </motion.div>
-
-                {/* Project 4: Sorting Visualizer */}
+                {/* Project 3: Sorting Visualizer */}
                 {/* <motion.div
                     className={styles.projectCard}
                     initial={{ opacity: 0, y: 30 }}
