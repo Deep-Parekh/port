@@ -6,7 +6,7 @@ import Message from './Message';
 import Composer from './Composer';
 import styles from './HealthAgent.module.css';
 
-const STORAGE_KEY = 'healthva-username';
+const STORAGE_KEY = 'health-agent-username';
 
 export default function Console() {
   const [username, setUsername] = useState('');
@@ -105,7 +105,7 @@ export default function Console() {
     <div className={styles.console}>
       <div className={styles.titlebar}>
         <span className={styles.dots}><i /><i /><i /></span>
-        <span className={styles.wordmark}>Health<b>VA</b></span>
+        <span className={styles.wordmark}>Health <b>Agent</b></span>
         <span className={styles.path}>/health-agent</span>
         <label className={styles.session}>
           <span className={`${styles.live} ${username ? styles.liveOn : ''}`} />

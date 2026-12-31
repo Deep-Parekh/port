@@ -35,9 +35,14 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.1 }}
                 >
-                    Software Engineer <br />
-                    <span className="gradient-text">Specializing in ML &amp; Web</span>
-                    <span className={`${styles.cursor} dark-only`} aria-hidden="true" />
+                    I lead delivery of <br />
+                    <span className="gradient-text">
+                        AI &amp; <span className={styles.nowrap}>full-stack</span>{' '}
+                        <span className={styles.nowrap}>
+                            products
+                            <span className={`${styles.cursor} dark-only`} aria-hidden="true" />
+                        </span>
+                    </span>
                 </motion.h1>
 
                 <motion.p
@@ -46,7 +51,7 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.2 }}
                 >
-                    Development lead who owns delivery end-to-end — turning ambiguous,
+                    Software engineer and development lead with 5+ years turning ambiguous,
                     customer-facing problems into shipped software, from discovery to production.
                     <br />Now building LLM agents.
                 </motion.p>
@@ -62,7 +67,7 @@ export default function Hero() {
                         <span className="light-only">View Projects</span>
                         <ArrowRight size={18} />
                     </Link>
-                    <a href="https://www.github.com/Deep-Parekh" target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn}>
+                    <a href="https://www.github.com/Deep-Parekh" target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn} aria-label="GitHub">
                         <Github size={20} />
                     </a>
                     <a href="https://www.linkedin.com/in/deepparekh/" target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn} aria-label="LinkedIn">

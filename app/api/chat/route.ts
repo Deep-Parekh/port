@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-// Server-side proxy to the HealthVA agent on Modal. The Modal URL and the
+// Server-side proxy to the Health Agent on Modal. The Modal URL and the
 // shared secret stay here (never shipped to the browser); the client only ever
 // calls same-origin /api/chat.
 export const runtime = 'nodejs';

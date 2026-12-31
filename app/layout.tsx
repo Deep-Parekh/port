@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { DM_Sans, JetBrains_Mono } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const dmSans = DM_Sans({
@@ -16,15 +17,22 @@ const jetBrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const title = "Deep Parekh — Software Engineer & ML/AI";
+const description =
+  "Software engineer and development lead with 5+ years owning delivery end-to-end — building LLM agents and scalable systems. M.S. in Artificial Intelligence.";
+
 export const metadata: Metadata = {
-  title: "Deep Parekh — Software Engineer & ML/AI",
-  description:
-    "Development lead with 4+ years owning delivery end-to-end — building LLM agents and scalable systems. M.S. in Artificial Intelligence at SJSU.",
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
   openGraph: {
-    title: "Deep Parekh — Software Engineer & ML/AI",
-    description:
-      "Development lead with 4+ years owning delivery end-to-end — building LLM agents and scalable systems. M.S. in Artificial Intelligence at SJSU.",
+    title,
+    description,
+    siteName: "Deep Parekh",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
 };
 
